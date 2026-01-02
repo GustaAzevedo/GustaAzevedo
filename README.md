@@ -1,13 +1,13 @@
 <h1 align="center">👋 Olá, eu sou Gustavo de Azevedo!</h1>
 <p align="center">
-    <em>Full-Stack Developer | Angular & Spring Boot Specialist</em>
+    <em>Software Engineer | Full-Stack | Angular & Spring Boot Specialist</em>
 </p>
 
 ---
 
-💼 **Desenvolvedor Full-Stack** com mais de 4 anos de experiência criando soluções escaláveis e de alta performance.  
-🎓 **Graduado em Tecnologia da Informação** e atualmente finalizando um **MBA em Engenharia de Software** na FIAP.  
-🌟 Apaixonado por tecnologia, otimização de sistemas e modernização de aplicações.  
+💼 **Software Engineer Full-Stack** com mais de **5 anos de experiência** no desenvolvimento de soluções escaláveis, performáticas e bem estruturadas.  
+🎓 **Graduado em Tecnologia da Informação** e **MBA em Engenharia de Software concluído** pela FIAP.  
+🌟 Atuo com foco em **boas práticas de arquitetura**, código limpo e evolução contínua. Sou **entusiasta em IA** e interessado em como ela pode apoiar engenharia de software e tomada de decisão.  
 
 ---
 
@@ -23,10 +23,20 @@
 ## 🛠️ **Outros Conhecimentos**
 <div>
     <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+    <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+    <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
     <img src="https://img.shields.io/badge/Oracle%20DB-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle DB">
     <img src="https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=red-hat-openshift&logoColor=white" alt="OpenShift">
     <img src="https://img.shields.io/badge/ElasticSearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="ElasticSearch">
 </div>
+
+---
+
+## 🧠 **Arquitetura & Boas Práticas**
+- Clean Architecture  
+- Arquitetura em Camadas  
+- Princípios de código limpo e manutenível  
+- Separação de responsabilidades e foco em escalabilidade  
 
 ---
 
