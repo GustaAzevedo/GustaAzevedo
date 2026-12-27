@@ -15,13 +15,11 @@ I modernize complex, business-critical systems: the ones full of rules, that can
 
 My work as an employee is private, so these are independent projects.
 
-### [MLConf-Back](https://github.com/GustaAzevedo/MLConf-Back)
-Backend for a package-checking system used in logistics. Modular monolith with a framework-independent core, ports and adapters, Flyway migrations and unit tests for the domain and use cases.
-`Java 17` `Spring Boot 3` `PostgreSQL` `Flyway` · *In progress: the REST layer comes next*
+### [MLConf](https://github.com/GustaAzevedo/MLConf-Back)
+Replaces the paper checklist when checking packages in logistics. Import the expected list, scan the barcodes, and see what matched, what is missing and what is extra. **It runs on your computer with one command and Docker.**
 
-### [ml-conferencia](https://github.com/GustaAzevedo/ml-conferencia)
-Frontend for the same problem. It imports the official package list, registers scans and shows matched, missing and extra packages in real time. RxJS handles scan events, and Signals hold the state.
-`Angular` `TypeScript` `RxJS` `Signals`
+- **[Backend](https://github.com/GustaAzevedo/MLConf-Back):** framework-independent core, ports and adapters, and API tests that also run on real PostgreSQL. `Java 17` `Spring Boot` `PostgreSQL` `Flyway`
+- **[Frontend](https://github.com/GustaAzevedo/ml-conferencia):** RxJS handles the scans, and Signals hold the state. `Angular` `TypeScript` `RxJS` `Signals`
 
 ### Multi-tenant e-commerce platform (private)
 One codebase that can host multiple independent stores. A CI lint rule fails the build on any data access without tenant scoping. Production data was migrated from SQLite to PostgreSQL with a rollback plan.
@@ -43,4 +41,4 @@ MBA in Software Engineering, FIAP · Technology degree in Internet Systems, Sena
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/gustavo-az-azevedo/)
+[Website](https://gustaazevedo.github.io) · [LinkedIn](https://www.linkedin.com/in/gustavo-az-azevedo/)
