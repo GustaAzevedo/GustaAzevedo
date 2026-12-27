@@ -13,14 +13,14 @@ I modernize complex, business-critical systems: the ones full of rules, that can
 
 ## Selected projects
 
-My professional work is private, so these are personal projects.
+My work as an employee is private, so these are independent projects.
 
 ### [MLConf-Back](https://github.com/GustaAzevedo/MLConf-Back)
 Backend for a package-checking system used in logistics. Modular monolith with a framework-independent core, ports and adapters, Flyway migrations and unit tests for the domain and use cases.
 `Java 17` `Spring Boot 3` `PostgreSQL` `Flyway` · *In progress: the REST layer comes next*
 
 ### [ml-conferencia](https://github.com/GustaAzevedo/ml-conferencia)
-Frontend for the same problem. It imports the official package list, reads barcodes and shows matched, missing and extra packages in real time. RxJS handles the event streams, and Signals hold the state.
+Frontend for the same problem. It imports the official package list, registers scans and shows matched, missing and extra packages in real time. RxJS handles scan events, and Signals hold the state.
 `Angular` `TypeScript` `RxJS` `Signals`
 
 ### Multi-tenant e-commerce platform (private)
