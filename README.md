@@ -1,64 +1,46 @@
-<h1 align="center">👋 Olá, eu sou Gustavo de Azevedo!</h1>
-<p align="center">
-    <em>Software Engineer | Full-Stack | Angular & Spring Boot Specialist</em>
-</p>
+# Hi, I'm Gustavo Azevedo
 
----
+**Senior Software Engineer · Java, Spring Boot & Angular · Legacy modernization with AI-assisted engineering**
 
-💼 **Software Engineer Full-Stack** com mais de **5 anos de experiência** no desenvolvimento de soluções escaláveis, performáticas e bem estruturadas.  
-🎓 **Graduado em Tecnologia da Informação** e **MBA em Engenharia de Software concluído** pela FIAP.  
-🌟 Atuo com foco em **boas práticas de arquitetura**, código limpo e evolução contínua. Sou **entusiasta em IA** e interessado em como ela pode apoiar engenharia de software e tomada de decisão.  
+I modernize complex, business-critical systems: the ones full of rules, that can't stop while they change. Based in Brazil (UTC-3).
 
----
+## How I work
 
-## ⚡ **Minhas Skills Principais**
-<div>
-    <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular">
-    <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java">
-    <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot">
-</div>
+- **Domain first:** DDD, hexagonal and clean architecture, SOLID
+- **Safe change:** automated tests and regression coverage before refactoring or rewriting
+- **Step-by-step migration:** from monolith to microservices, with new front ends embedded in existing products
+- **AI as leverage:** coding agents, MCP and RAG to speed up analysis and delivery, with human design and review
 
----
+## Selected projects
 
-## 🛠️ **Outros Conhecimentos**
-<div>
-    <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-    <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-    <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
-    <img src="https://img.shields.io/badge/Oracle%20DB-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle DB">
-    <img src="https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=red-hat-openshift&logoColor=white" alt="OpenShift">
-    <img src="https://img.shields.io/badge/ElasticSearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="ElasticSearch">
-</div>
+My professional work is private, so these are personal projects.
 
----
+### [MLConf-Back](https://github.com/GustaAzevedo/MLConf-Back)
+Backend for a package-checking system used in logistics. Modular monolith with a framework-independent core, ports and adapters, Flyway migrations and unit tests for the domain and use cases.
+`Java 17` `Spring Boot 3` `PostgreSQL` `Flyway` · *In progress: the REST layer comes next*
 
-## 🧠 **Arquitetura & Boas Práticas**
-- Clean Architecture  
-- Arquitetura em Camadas  
-- Princípios de código limpo e manutenível  
-- Separação de responsabilidades e foco em escalabilidade  
+### [ml-conferencia](https://github.com/GustaAzevedo/ml-conferencia)
+Frontend for the same problem. It imports the official package list, reads barcodes and shows matched, missing and extra packages in real time. RxJS handles the event streams, and Signals hold the state.
+`Angular` `TypeScript` `RxJS` `Signals`
 
----
+### Multi-tenant e-commerce platform (private)
+One codebase that can host multiple independent stores. A CI lint rule fails the build on any data access without tenant scoping. Production data was migrated from SQLite to PostgreSQL with a rollback plan.
+`TypeScript` `React` `Node.js` `PostgreSQL` `Docker` `Terraform` `GitHub Actions`
 
-## 🎯 **Atualmente Focado em**
-<div>
-    <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular">
-    <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot">
-    <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java">
-</div>
+## Tech stack
 
----
+| Area | Tools |
+|---|---|
+| Back end | Java, Spring Boot, Spring MVC, Hibernate/JPA, Node.js |
+| Front end | Angular, TypeScript, RxJS, React |
+| Data and messaging | PostgreSQL, Oracle, MongoDB, Elasticsearch, RabbitMQ |
+| Cloud and delivery | AWS, Docker, Kubernetes, OpenShift, GitLab CI/CD, Azure DevOps, Terraform |
+| Applied AI | LLMs, RAG, Model Context Protocol (MCP), AI agents |
 
-## 📊 **GitHub Stats**
-<p align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=GustaAzevedo" alt="GitHub Streak">
-</p>
+## Education
 
----
+MBA in Software Engineering, FIAP · Technology degree in Internet Systems, Senac
 
-## 🌐 **Conecte-se Comigo**
-<p align="center">
-    <a href="https://linkedin.com/in/gustavo-az-azevedo" target="_blank">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-    </a>
-</p>
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/gustavo-az-azevedo/)
