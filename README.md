@@ -1,44 +1,54 @@
-# Hi, I'm Gustavo Azevedo
+# I modernize complex Java systems.
 
-**Senior Software Engineer · Java, Spring Boot & Angular · Legacy modernization with AI-assisted engineering**
+I'm Gustavo Azevedo, a senior full stack engineer in Brazil (UTC-3), working with Java, Spring Boot and Angular. I change systems that can't stop, one tested part at a time.
 
-I modernize complex, business-critical systems: the ones full of rules, that can't stop while they change. Based in Brazil (UTC-3).
+**[See the work with pictures](https://gustaazevedo.github.io)** · [LinkedIn](https://www.linkedin.com/in/gustavo-az-azevedo/) · *[Leia em português](README.pt-BR.md)*
+
+## Projects you can run
+
+My work as an employee is private, so these are independent projects. Each one starts on your computer with one command and Docker.
+
+### [Na Régua](https://github.com/GustaAzevedo/na-regua): never two customers at the same time
+
+<a href="https://github.com/GustaAzevedo/na-regua"><img src="https://raw.githubusercontent.com/GustaAzevedo/na-regua/main/docs/images/agenda.gif" width="720" alt="Weekly agenda of a barbershop. A booking is dragged over a taken time, which turns red, and then to a free one"></a>
+
+Barbershop booking. A college project from 2022, rebuilt from the ground up.
+
+- The database itself refuses two bookings at the same time, and a test sends many requests at once to prove it.
+- Three separate domains. The build fails if one starts to depend on another.
+
+`Java 17` `Spring Boot 4` `Spring Security` `PostgreSQL` `Angular 21` `Playwright`
+
+### [MLConf](https://github.com/GustaAzevedo/MLConf-Back): one scan tells if the package belongs
+
+<a href="https://github.com/GustaAzevedo/MLConf-Back"><img src="https://raw.githubusercontent.com/GustaAzevedo/MLConf-Back/main/images/check.gif" width="720" alt="Packages are scanned one after the other, and the screen turns red when one is not on the list"></a>
+
+Built for a logistics provider that wanted to check packages faster, with an answer you can read from across the room. [API](https://github.com/GustaAzevedo/MLConf-Back) and [screens](https://github.com/GustaAzevedo/ml-conferencia).
+
+- Scans wait in line and are sent one at a time, so none is lost or counted twice.
+- Operators scan, managers finish. A test tries every private route without signing in.
+
+`Java 17` `Spring Boot 4` `PostgreSQL` `Angular 21` `Signals` `Testcontainers`
+
+### Multi-tenant stores (private code)
+
+One codebase for many independent stores. Automated tests try to reach one store's data from another. If they get in, the build fails.
+
+`TypeScript` `React` `Node.js` `PostgreSQL` `Terraform`
 
 ## How I work
 
-- **Domain first:** DDD, hexagonal and clean architecture, SOLID
-- **Safe change:** automated tests and regression coverage before refactoring or rewriting
-- **Step-by-step migration:** from monolith to microservices, with new front ends embedded in existing products
-- **AI as leverage:** coding agents, MCP and RAG to speed up analysis and delivery, with human design and review
+- **I start with the rules.** What the business needs comes before any technology.
+- **I change one part at a time.** Tests record how things work today, and people keep working.
+- **AI helps, I decide.** Coding agents, RAG and MCP speed up analysis and code. The design and the result are my responsibility.
 
-## Selected projects
+## Tools
 
-My work as an employee is private, so these are independent projects.
-
-### [MLConf](https://github.com/GustaAzevedo/MLConf-Back)
-Replaces the paper checklist when checking packages in logistics. Import the expected list, scan the barcodes, and see what matched, what is missing and what is extra. **It runs on your computer with one command and Docker.**
-
-- **[Backend](https://github.com/GustaAzevedo/MLConf-Back):** framework-independent core, ports and adapters, and API tests that also run on real PostgreSQL. `Java 17` `Spring Boot` `PostgreSQL` `Flyway`
-- **[Frontend](https://github.com/GustaAzevedo/ml-conferencia):** RxJS handles the scans, and Signals hold the state. `Angular` `TypeScript` `RxJS` `Signals`
-
-### Multi-tenant e-commerce platform (private)
-One codebase that can host multiple independent stores. A CI lint rule fails the build on any data access without tenant scoping. Production data was migrated from SQLite to PostgreSQL with a rollback plan.
-`TypeScript` `React` `Node.js` `PostgreSQL` `Docker` `Terraform` `GitHub Actions`
-
-## Tech stack
-
-| Area | Tools |
+| Area | |
 |---|---|
-| Back end | Java, Spring Boot, Spring MVC, Hibernate/JPA, Node.js |
+| Back end | Java, Spring Boot, Spring Security, Hibernate/JPA, Node.js |
 | Front end | Angular, TypeScript, RxJS, React |
-| Data and messaging | PostgreSQL, Oracle, MongoDB, Elasticsearch, RabbitMQ |
-| Cloud and delivery | AWS, Docker, Kubernetes, OpenShift, GitLab CI/CD, Azure DevOps, Terraform |
-| Applied AI | LLMs, RAG, Model Context Protocol (MCP), AI agents |
+| Data and messaging | PostgreSQL, Oracle, MongoDB, RabbitMQ |
+| Delivery | Docker, Kubernetes, OpenShift, AWS, GitLab CI/CD, GitHub Actions, Terraform |
 
-## Education
-
-MBA in Software Engineering, FIAP · Technology degree in Internet Systems, Senac
-
-## Contact
-
-[Website](https://gustaazevedo.github.io) · [LinkedIn](https://www.linkedin.com/in/gustavo-az-azevedo/)
+MBA in Software Engineering, FIAP. Technology degree in Internet Systems, Senac.
